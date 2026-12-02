@@ -1,30 +1,30 @@
 {
-  "fetched_at": 1796066470,
+  "fetched_at": 1796179470,
   "username": "kxrook",
   "ratings": {
     "chess": {
       "daily": {
-        "current": 1199,
+        "current": 1205,
         "best": 1219,
-        "last_played": 1796061643,
+        "last_played": 1796172022,
         "source": "stats"
       },
       "rapid": {
-        "current": 940,
+        "current": 951,
         "best": 1058,
-        "last_played": 1795572213,
+        "last_played": 1796073044,
         "source": "stats"
       },
       "blitz": {
-        "current": 684,
+        "current": 693,
         "best": 833,
-        "last_played": 1795820410,
+        "last_played": 1796074400,
         "source": "stats"
       },
       "bullet": {
-        "current": 367,
+        "current": 401,
         "best": 696,
-        "last_played": 1779575668,
+        "last_played": 1796077767,
         "source": "stats"
       }
     },
@@ -32,7 +32,7 @@
       "daily": {
         "current": 957,
         "best": 958,
-        "last_played": 1796024453,
+        "last_played": 1796077869,
         "source": "stats"
       },
       "blitz": {
