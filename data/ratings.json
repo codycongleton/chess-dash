@@ -1,18 +1,18 @@
 {
-  "fetched_at": 1797299749,
+  "fetched_at": 1797387844,
   "username": "kxrook",
   "ratings": {
     "chess": {
       "daily": {
         "current": 1164,
         "best": 1219,
-        "last_played": 1797290962,
+        "last_played": 1797384363,
         "source": "stats"
       },
       "rapid": {
-        "current": 952,
+        "current": 932,
         "best": 1058,
-        "last_played": 1797288959,
+        "last_played": 1797374497,
         "source": "stats"
       },
       "blitz": {
